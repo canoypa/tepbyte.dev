@@ -1,12 +1,5 @@
 [
   {
-    "id": "new-graduate-pillar-tech",
-    "url": "https://zenn.dev/port_inc/articles/new-graduate-pillar-tech",
-    "title": "新卒エンジニアを支える技術",
-    "excerpt": "この記事は ポート株式会社 サービス開発部 Advent Calendar 2024 の 16 日目です。 はじめに こんにちは、新卒エンジニアとしてポート株式会社で就活会議の開発をやってます、Cano です。 ポートでは、Vim や Linux 使いの方もいたりいなかったりと、開発環境を各々の好みに合わせて選ぶことができます。 私もプライベートと変わらない環境で開発ができていて、生産性高く開発できるな〜と感じています。 一方で、以前までプライベートでは Windows を使用していたのですが、貸与 PC が MacBook だったため、使用できるツールの選択肢が変わりました。 またプライベー",
-    "publishedAt": "2024-12-16T13:16:54.030+09:00"
-  },
-  {
     "id": "happy-1password-ssh",
     "url": "https://zenn.dev/port_inc/articles/happy-1password-ssh",
     "title": "1Password に SSH 接続もコミット署名も管理してもらおう",
@@ -33,5 +26,12 @@
     "title": "Agent Plugins のチーム配布と、それに耐えられるスキル設計",
     "excerpt": "はじめに ポート株式会社の Cano です。👋 以前、Instructions の整備をエージェントに任せる方法を書きました。 当時は指示ファイルを配置している .agents/ フォルダを git 管理せず、チームへの共有は「よかったら使ってね」と Google Drive に入れておき、一応共有されてる程度の状態でした。 しかしながら、これでは導入のためにダウンロードして、適切なフォルダに配置して、更新があれば再ダウンロードして...と手間がかかります。 ちょうどこの課題をどうにかしたいと考えていたタイミングで、Agent Plugins が VS Code 1.110 でサポートされまし",
     "publishedAt": "2026-05-06T23:47:17.363+09:00"
+  },
+  {
+    "id": "astro-remove-playform-compress",
+    "url": "https://zenn.dev/port_inc/articles/astro-remove-playform-compress",
+    "title": "@playform/compress を外したら Astro のビルドが十数秒になった",
+    "excerpt": "この記事は ポート株式会社 サービス開発部 Advent Calendar 2026 の 4 日目です。 はじめに Astro で作っている個人サイト (tepbyte.dev) では、ビルドの出力を @playform/compress という integration で圧縮していました。 compress は HTML や CSS、JS、画像、SVG、JSON をまとめて圧縮してくれる integration です。 サイトを Astro で作り直したときに、ノリで入れていました。 ビルドは GitHub Actions で自動で走っていたので、かかる時間は気に留めていませんでした。 ある",
+    "publishedAt": "2026-12-04T10:42:47.063+09:00"
   }
 ]
