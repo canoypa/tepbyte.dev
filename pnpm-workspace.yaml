@@ -6,3 +6,9 @@ allowBuilds:
   esbuild: true
   workerd: false
   '@parcel/watcher': false
+
+# svgo 4.1.0 が指定する範囲には脆弱性を直した版がないため、範囲の外の版に上げる。
+# TODO: svgo が css-select 7 と css-what 8 に対応したら外す
+overrides:
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
