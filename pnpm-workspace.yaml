@@ -6,3 +6,8 @@ allowBuilds:
   esbuild: true
   workerd: false
   '@parcel/watcher': false
+
+# babel-plugin-jsx-dom-expressions 0.40 が指定する範囲には、脆弱性を直した parse5 がない。
+# TODO: このプラグインを使わない @astrojs/solid-js 8 に上げたら外す
+overrides:
+  babel-plugin-jsx-dom-expressions>parse5: ^8.1.1
